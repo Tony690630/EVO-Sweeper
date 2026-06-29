@@ -1,0 +1,6 @@
+{
+  "name": "Evo-Sweeper",
+  "description": "進化雷區 Evo-Sweeper - 一款加入角色血量、金幣、與成長要素的新款踩地雷遊戲。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
